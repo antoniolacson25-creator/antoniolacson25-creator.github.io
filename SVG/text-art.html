@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Task 6.1 - SVG Text Art</title>
+  <style>
+    body { margin: 0; text-align: center; }
+    svg { max-width: 100%; height: auto; background: #fff0f5; }
+  </style>
+</head>
+<body>
+  <svg width="900" height="780" viewBox="0 0 900 780" font-family="'Times New Roman', 'Liberation Serif', serif">
+    <defs>
+      <path id="right1" d="M 450 210 C 480 110, 570 50, 665 50 C 790 50, 870 150, 870 275 C 870 470, 640 590, 450 740" />
+      <path id="left1" d="M 450 740 C 260 590, 30 470, 30 275 C 30 150, 110 50, 235 50 C 330 50, 420 110, 450 210" />
+      <path id="right2" d="M 450 248 C 475 164, 551 114, 631 114 C 736 114, 803 198, 803 303 C 803 467, 610 568, 450 694" />
+      <path id="left2" d="M 450 694 C 290 568, 97 467, 97 303 C 97 198, 164 114, 269 114 C 349 114, 425 164, 450 248" />
+      <path id="right3" d="M 450 287 C 470 219, 532 178, 596 178 C 681 178, 736 246, 736 331 C 736 464, 579 545, 450 647" />
+      <path id="left3" d="M 450 647 C 321 545, 164 464, 164 331 C 164 246, 219 178, 304 178 C 368 178, 430 219, 450 287" />
+      <path id="right4" d="M 450 325 C 466 273, 512 242, 562 242 C 627 242, 668 294, 668 359 C 668 460, 549 523, 450 601" />
+      <path id="left4" d="M 450 601 C 351 523, 232 460, 232 359 C 232 294, 273 242, 338 242 C 388 242, 434 273, 450 325" />
+      <path id="titleCurve" d="M 300 455 Q 450 390 600 455" />
+      <path id="authorCurve" d="M 310 485 Q 450 545 590 485" />
+    </defs>
+
+    <text font-size="29.4" fill="#8e0f3c">
+      <textPath href="#right1" startOffset="34">Let me not to the marriage of true minds / Admit impediments. Love is not love / Which alters when it</textPath>
+    </text>
+    <text font-size="26.8" fill="#8e0f3c">
+      <textPath href="#left1" startOffset="10">alteration finds, / Or bends with the remover to remove. / O no! it is an ever-fixed mark / That looks on tempests</textPath>
+    </text>
+    <text font-size="29.1" fill="#c2185b">
+      <textPath href="#right2" startOffset="34">and is never shaken; / It is the star to every wand&#8217;ring bark, / Whose worth&#8217;s unknown,</textPath>
+    </text>
+    <text font-size="30.0" fill="#c2185b">
+      <textPath href="#left2" startOffset="10">although his height be taken. / Love&#8217;s not Time&#8217;s fool, though rosy lips and cheeks</textPath>
+    </text>
+    <text font-size="30.0" fill="#7b1fa2">
+      <textPath href="#right3" startOffset="34">/ Within his bending sickle&#8217;s compass come; / Love alters not</textPath>
+    </text>
+    <text font-size="30.0" fill="#7b1fa2">
+      <textPath href="#left3" startOffset="10">with his brief hours and weeks, / But bears it out even to the</textPath>
+    </text>
+    <text font-size="30.0" fill="#d6336c">
+      <textPath href="#right4" startOffset="34">edge of doom. / If this be error and upon me</textPath>
+    </text>
+    <text font-size="30.0" fill="#d6336c">
+      <textPath href="#left4" startOffset="10">prov&#8217;d, / I never writ, nor no man ever lov&#8217;d.</textPath>
+    </text>
+
+    <text font-size="88" font-style="italic" font-weight="bold" fill="#8e0f3c" text-anchor="middle">
+      <textPath href="#titleCurve" startOffset="50%">Love</textPath>
+    </text>
+    <text font-size="21" fill="#7b1fa2" text-anchor="middle">
+      <textPath href="#authorCurve" startOffset="50%">Sonnet 116 by Shakespeare</textPath>
+    </text>
+  </svg>
+</body>
+</html>
